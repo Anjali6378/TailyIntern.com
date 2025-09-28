@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f9fcff;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+header nav a {
+  margin:0 45px;
+}
+
+.logo img {
+  height: 70px;   
+  width: auto;    
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar ul li {
+  margin: 0 15px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #007bff;
+}
+
+.profile-icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Main Section */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.left {
+  flex: 1;
+}
+.left h1 {
+  font-size: 40px;
+  color: #0a3d91;
+  margin-bottom: 15px;
+}
+.left p {
+  font-size: 18px;
+  color: #444;
+}
+
+/* Register Box */
+.register-box {
+  flex: 1;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+.register-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #0a3d91;
+  text-align: center;
+}
+.register-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+.register-box input:focus {
+  border-color: #0a3d91;
+  outline: none;
+}
+.register-box button {
+  width: 100%;
+  padding: 12px;
+  background: #0a3d91;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.register-box button:hover {
+  background: #092d6d;
+}
+.register-box p {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+.register-box p a {
+  color: #0a3d91;
+  text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+  background: #0d1b2a;
+  color: #fff;
+  padding: 50px;
+  margin-top: 40px;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.footer-content h3 {
+  font-size: 22px;
+}
+.footer-content h4 {
+  margin-bottom: 10px;
+}
+.footer-content ul {
+  list-style: none;
+}
+.footer-content ul li {
+  margin-bottom: 8px;
+}
+.socials p {
+  font-size: 14px;
+}
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 15px;
+}
+

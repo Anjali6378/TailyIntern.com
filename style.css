@@ -18,6 +18,9 @@ body {
   background: #fff;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
+header nav a {
+  margin:0 45px;
+}
 
 .logo img {
   height: 70px;   
@@ -36,7 +39,7 @@ body {
 .navbar ul li a {
   text-decoration: none;
   color: #333;
-  font-weight: 500;
+  font-weight: 600;
   transition: color 0.3s ease;
 }
 
